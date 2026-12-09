@@ -91,6 +91,7 @@ final class JavaDocLinkImpl implements JavaDocLink {
 		VERSIONS.put("26", VERSIONS.get("11"));
 		VERSIONS.put("27", VERSIONS.get("11"));
 		VERSIONS.put("28", VERSIONS.get("11"));
+		VERSIONS.put("29", VERSIONS.get("11"));
 	}
 
 	private final String base;
