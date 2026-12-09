@@ -17,10 +17,10 @@ jobs:
         java-version: 11
         distribution: temurin
         server-id: central
-        server-username: MAVEN_USERNAME
-        server-password: MAVEN_PASSWORD
+        server-username-env-var: MAVEN_USERNAME
+        server-password-env-var: MAVEN_PASSWORD
         gpg-private-key: ${{ secrets.PGP_KEY }}
-        gpg-passphrase: PGP_PASSPHRASE
+        gpg-passphrase-env-var: PGP_PASSPHRASE
     - name: Build and Deploy with Maven
       run: mvn -B -P sign-artifacts deploy --no-transfer-progress
       env:
